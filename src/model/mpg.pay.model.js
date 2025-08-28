@@ -35,7 +35,7 @@ module.exports = class MpgPayModel extends BaseModel {
             Varchar(50)
             例：2014-05-15 15:00:00(+08:00 時區)這個時間的時間戳記為1400137200。
          */
-    this.TimeStamp = new Date().getTime();
+    this.TimeStamp = Math.floor(new Date().getTime() / 1000);
 
     this.LangType = "zh-tw";
 
